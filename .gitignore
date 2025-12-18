@@ -1,0 +1,8 @@
+# Ignorar arquivos de log
+*.log
+*.html
+*.xml
+*.png
+
+# Ignorar a pasta venv
+venv/
